@@ -1,0 +1,6 @@
+file;method;time_ms;brightness;rms_contrast;weber_contrast;entropy
+sample_night_forest.jpg;original;0.0;16.81;5.56;1.55;3.2066
+sample_night_forest.jpg;clahe_bilateral;126.1;29.0;10.31;1.72;4.8805
+sample_night_forest.jpg;fast_retinex_hsv;77.0;69.53;32.26;4.67;6.6098
+sample_night_forest.jpg;zotin_proskurin;137.2;122.53;50.34;10.41;7.4498
+sample_night_forest.jpg;lime_simplified;308.8;100.77;12.82;0.57;4.5276
