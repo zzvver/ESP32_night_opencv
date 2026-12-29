@@ -1,0 +1,6 @@
+file;method;time_ms;brightness;rms_contrast;weber_contrast;entropy
+sample_day_forest.jpg;original;0.0;125.15;55.82;2.56;7.2303
+sample_day_forest.jpg;msr_hsv;122.0;123.2;58.87;12.33;7.6085
+sample_day_forest.jpg;dark_channel_dehaze;89.3;79.09;55.3;5.97;7.0962
+sample_day_forest.jpg;shades_of_gray;10.4;120.62;54.33;2.61;7.1824
+sample_day_forest.jpg;clahe_lab;96.5;126.97;54.93;2.84;7.4755
